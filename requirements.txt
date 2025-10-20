@@ -1,0 +1,34 @@
+# Choose ONE of the following based on which version you want to use:
+
+# ============================================
+# OPTION 1: FFmpeg Version (FASTEST) ✨
+# ============================================
+# File: video_mixer.py
+# No Python packages needed!
+# Just install FFmpeg:
+#   - Windows: https://ffmpeg.org/download.html (add to PATH)
+#   - Linux: sudo apt install ffmpeg
+#   - Mac: brew install ffmpeg
+
+# ============================================
+# OPTION 2: Hybrid Version (BEST OF BOTH) 🚀⭐
+# ============================================
+# File: video_mixer_hybrid.py
+# OpenCV for fast video + MoviePy for audio
+# Install: pip install opencv-python moviepy
+opencv-python>=4.8.0
+moviepy>=1.0.3
+
+# ============================================
+# OPTION 3: OpenCV Version (Fast, no audio)
+# ============================================
+# File: video_mixer_opencv.py
+# Install: pip install opencv-python
+opencv-python>=4.8.0
+
+# ============================================
+# OPTION 4: MoviePy Version (Slowest but easy)
+# ============================================
+# File: video_mixer_moviepy.py
+# Install: pip install moviepy
+moviepy>=1.0.3
